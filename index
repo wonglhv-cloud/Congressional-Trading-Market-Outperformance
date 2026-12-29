@@ -1,0 +1,15 @@
+html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Congressional Trading & Market Outperformance</title>
+  <style>
+    body { margin: 0; }
+    iframe { width: 100%; height: 100vh; border: none; }
+  </style>
+</head>
+<body>
+  <iframe src="congressional-trading.pdf"></iframe>
+</body>
+</html>
